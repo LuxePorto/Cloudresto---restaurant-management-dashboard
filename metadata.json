@@ -1,0 +1,5 @@
+{
+  "name": "CloudResto - Restaurant Management Dashboard",
+  "description": "A modern, cloud-based SaaS dashboard for managing restaurants, cafes, or food chains. It includes modules for a POS system, menu and inventory management, staff and customer tracking, and detailed analytics.",
+  "requestFramePermissions": []
+}
